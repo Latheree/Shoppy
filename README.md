@@ -41,3 +41,5 @@ To turn it on: **Settings → Pages → Branch: main → Save**.
 ## Note
 
 Checkout is a demo only. To take real payments you would need to connect a payment service and a backend.
+
+This was an Shopy Website
