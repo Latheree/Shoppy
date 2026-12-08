@@ -4,7 +4,7 @@ A simple online shop for handmade home goods,its Name was Shoppy and built with 
 
 ## Features
 
-- Product grid with 8 sample products.
+- Product grid with 8 sample products
 - Category filters (All, Ceramics, Textiles, Candles)
 - Shopping cart that slides in from the side
 - Change quantities and see the running total
