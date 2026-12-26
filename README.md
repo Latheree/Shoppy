@@ -12,6 +12,7 @@ A simple online shop for handmade home goods,its Name was Shoppy and built with 
 - Works on phones and desktops, in light and dark mode.
 - Demo checkout (no real payment).
 - No Real Amount Needed.
+- No Payment.
 
 
 ## How to run
