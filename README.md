@@ -11,8 +11,7 @@ A simple online shop for handmade home goods,its Name was Shoppy and built with 
 - Cart is saved in the browser, so it stays after a refresh.
 - Works on phones and desktops, in light and dark mode.
 - Demo checkout (no real payment).
-- No Real Amount Needed.
-
+- No Real Amount.
 
 
 ## How to run
